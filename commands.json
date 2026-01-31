@@ -1,0 +1,40 @@
+{
+  "apps": [
+    {
+      "id": "obsidian",
+      "label": "Obsidian",
+      "commands": [
+        {"hotkey": "Ctrl+P", "desc": "Command palette"},
+        {"hotkey": "Ctrl+O", "desc": "Quick switcher"},
+        {"hotkey": "Ctrl+Shift+F", "desc": "Search in all files"},
+        {"hotkey": "Ctrl+G", "desc": "Open graph view"},
+        {"hotkey": "Ctrl+E", "desc": "Toggle preview/edit mode"}
+      ]
+    },
+    {
+      "id": "vscode",
+      "label": "VS Code",
+      "commands": [
+        {"hotkey": "Ctrl+Shift+P", "desc": "Command palette"},
+        {"hotkey": "Ctrl+P", "desc": "Quick open file"},
+        {"hotkey": "Ctrl+`", "desc": "Toggle terminal"},
+        {"hotkey": "Ctrl+Shift+F", "desc": "Find in files"},
+        {"hotkey": "F12", "desc": "Go to definition"}
+      ]
+    },
+    {
+      "id": "git",
+      "label": "git",
+      "commands": [
+        {"hotkey": "git status", "desc": "Show working tree status"},
+        {"hotkey": "git add -A", "desc": "Stage all changes"},
+        {"hotkey": "git commit -m \"…\"", "desc": "Commit staged changes"},
+        {"hotkey": "git pull", "desc": "Fetch + merge/rebase from upstream"},
+        {"hotkey": "git push", "desc": "Push to remote"}
+      ]
+    },
+    {"id": "github", "label": "GitHub", "commands": []},
+    {"id": "mtree", "label": "mTree", "commands": []},
+    {"id": "btree", "label": "bTree", "commands": []}
+  ]
+}
